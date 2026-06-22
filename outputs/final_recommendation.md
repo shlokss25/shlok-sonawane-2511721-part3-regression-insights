@@ -1,0 +1,1 @@
+Focus on marketing spend, footfall and inventory availability. Regression shows association, not causation. Use results for prioritization, not proof.

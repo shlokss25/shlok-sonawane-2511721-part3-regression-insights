@@ -1,0 +1,1 @@
+Model comparison completed. Multiple regression had highest R-squared and best business usefulness.

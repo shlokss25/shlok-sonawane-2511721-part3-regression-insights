@@ -1,0 +1,1 @@
+Reference category: East. Dummy variables created for other regions. Final model uses marketing spend, footfall, inventory availability and region dummies.

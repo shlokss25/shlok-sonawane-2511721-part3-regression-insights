@@ -1,0 +1,1 @@
+Residuals calculated as Actual Sales - Predicted Sales. Large positive residuals indicate under-prediction; large negative residuals indicate over-prediction.
